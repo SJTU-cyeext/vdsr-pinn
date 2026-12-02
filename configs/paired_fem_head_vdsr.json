@@ -1,0 +1,12 @@
+{
+  "model": "vdsr",
+  "case": "paired_15h_fem_head",
+  "primary": "training/paired/fem_head_primary.npz",
+  "audit": "training/paired/fem_head_audit.npz",
+  "seed": 3101,
+  "adam_updates": 2000,
+  "lbfgs_iterations": 200,
+  "wall_seconds": 43200.0,
+  "hydraulic_source": "fem_head",
+  "comparison_role": "hydraulic_input_diagnostic"
+}

@@ -1,0 +1,12 @@
+{
+  "model": "vdsr",
+  "case": "mid_storm",
+  "primary": "training/main/mid_storm_primary.npz",
+  "audit": "training/main/mid_storm_audit.npz",
+  "seed": 3101,
+  "adam_updates": 2000,
+  "lbfgs_iterations": 200,
+  "wall_seconds": 21600.0,
+  "hydraulic_source": "pinn_head",
+  "comparison_role": "principal"
+}

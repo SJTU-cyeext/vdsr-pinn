@@ -1,0 +1,12 @@
+{
+  "model": "displacement",
+  "case": "paired_15h_pinn_head",
+  "primary": "training/paired/pinn_head_primary.npz",
+  "audit": "training/paired/pinn_head_audit.npz",
+  "seed": 3101,
+  "adam_updates": 2000,
+  "lbfgs_iterations": 200,
+  "wall_seconds": 43200.0,
+  "hydraulic_source": "pinn_head",
+  "comparison_role": "hydraulic_input_diagnostic"
+}
